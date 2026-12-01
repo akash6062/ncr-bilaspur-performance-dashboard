@@ -12,7 +12,7 @@
 \
 // STEP 1: Paste your Google Apps Script URL here.\
 \
-const API_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";\
+const API_URL = "AKfycbyqjUpGoYRlnZZ5xC7ia4wjbOJTLc7kfRL2w-nSKN5o36TvwSYUmvfbc9l2ABoLpZrFNA";\
 \
 // Automatic refresh interval: 60 seconds\
 const REFRESH_INTERVAL = 60000;\
