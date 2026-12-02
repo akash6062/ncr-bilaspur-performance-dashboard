@@ -1,275 +1,259 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.2">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+
+  <title>NCR Bilaspur | Performance Intelligence</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 </head>
+
 <body>
-<p class="p1"><br></p>
-<p class="p2">&lt;!DOCTYPE html&gt;</p>
-<p class="p2">&lt;html lang="en"&gt;</p>
-<p class="p2">&lt;head&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;meta name="theme-color" content="#080b12"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;title&gt;NCR Bilaspur | Performance Intelligence&lt;/title&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;link rel="stylesheet" href="styles.css"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"&gt;&lt;/script&gt;</p>
-<p class="p2">&lt;/head&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;body&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;div class="background-glow"&gt;&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;div class="dashboard"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- HEADER --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;header class="topbar"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="brand"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="brand-logo"&gt;SF&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;h3&gt;PERFORMANCE &lt;span&gt;INTELLIGENCE&lt;/span&gt;&lt;/h3&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;small&gt;OPERATIONS CONTROL CENTER&lt;/small&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="header-right"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="live-status"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;span class="pulse"&gt;&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>LIVE DATA</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;span id="lastUpdated"&gt;Connecting...&lt;/span&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button id="refreshBtn" title="Refresh data"&gt;↻&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- HERO --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="hero"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;NORTH REGION / FACILITY PERFORMANCE&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;h1&gt;NCR Bilaspur &lt;span&gt;DC&lt;/span&gt;&lt;/h1&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;p&gt;Daily operational performance and KPI intelligence.&lt;/p&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="filter-box"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;label&gt;REPORTING PERIOD&lt;/label&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;select id="monthFilter"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;option value="all"&gt;All Available Dates&lt;/option&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/select&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- KPI CARDS --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="kpi-grid"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;article class="kpi-card blue"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-label"&gt;AVERAGE DAILY SCORE&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-value" id="averageScore"&gt;--&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-description"&gt;Selected reporting period&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/article&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;article class="kpi-card purple"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-label"&gt;LATEST QTD SCORE&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-value" id="qtdScore"&gt;--&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-description"&gt;Latest recorded QTD score&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/article&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;article class="kpi-card green"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-label"&gt;BEST DAILY SCORE&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-value" id="bestScore"&gt;--&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-description" id="bestDate"&gt;Highest recorded score&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/article&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;article class="kpi-card orange"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-label"&gt;WORKING DAYS&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-value" id="workingDays"&gt;--&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="kpi-description"&gt;Records available&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/article&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- SCORE GRAPH --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="section-heading"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;PERFORMANCE ANALYTICS&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;h2&gt;Score Movement&lt;/h2&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;span&gt;QTD vs Daily Score&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="panel"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="panel-header"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;h3&gt;Daily Performance Trend&lt;/h3&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;p&gt;Track your daily score against the QTD score.&lt;/p&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;span class="chart-tag"&gt;SCORE TREND&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="chart-container score-chart"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;canvas id="scoreChart"&gt;&lt;/canvas&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- OPERATIONAL KPI GRAPH --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="section-heading"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;OPERATIONAL HEALTH&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;h2&gt;KPI Trend Analysis&lt;/h2&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;span&gt;Daily operational indicators&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="panel"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="panel-header"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;h3&gt;Operational KPI Trends&lt;/h3&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;p&gt;Select the indicators you want to compare.&lt;/p&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;span class="chart-tag"&gt;MULTI KPI&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="metric-buttons"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="lpt"&gt;LPT U/S&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="received"&gt;Received to In-Transit&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="productivity"&gt;Productivity&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="misr"&gt;MISR&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="floor"&gt;Floor Miss&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button class="active" data-metric="prime"&gt;Prime Misses&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="chart-container operational-chart"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;canvas id="operationalChart"&gt;&lt;/canvas&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- PERFORMANCE TABLE --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="section-heading"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;DAILY RECORDS&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;h2&gt;Performance History&lt;/h2&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;span id="recordCount"&gt;0 Records&lt;/span&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;section class="panel table-panel"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="table-toolbar"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;input</p>
-<p class="p2"><span class="Apple-converted-space">        </span>type="search"</p>
-<p class="p2"><span class="Apple-converted-space">        </span>id="searchInput"</p>
-<p class="p2"><span class="Apple-converted-space">        </span>placeholder="Search date, KPI or remarks..."</p>
-<p class="p2"><span class="Apple-converted-space">      </span>&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;button id="csvBtn"&gt;↓ Export CSV&lt;/button&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;div class="table-scroll"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;table&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;thead&gt;</p>
-<p class="p2"><span class="Apple-converted-space">          </span>&lt;tr&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Date&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;QTD Score&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Daily Score&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;LPT U/S&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Received to In-Transit&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Productivity&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;MISR&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Floor Miss&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Prime Misses&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Scan &amp; Deliver&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;th&gt;Remarks&lt;/th&gt;</p>
-<p class="p2"><span class="Apple-converted-space">          </span>&lt;/tr&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;/thead&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;tbody id="tableBody"&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">          </span>&lt;tr&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;td colspan="11" class="empty"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">              </span>Connecting to Google Sheets...</p>
-<p class="p2"><span class="Apple-converted-space">            </span>&lt;/td&gt;</p>
-<p class="p2"><span class="Apple-converted-space">          </span>&lt;/tr&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">        </span>&lt;/tbody&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">      </span>&lt;/table&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
-<p class="p1"><br></p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;!-- FOOTER --&gt;</p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;footer&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;span&gt;SHADOWFAX · NCR BILASPUR DC&lt;/span&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">    </span>&lt;span&gt;AUTO REFRESH: 60 SECONDS&lt;/span&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
-<p class="p1"><br></p>
-<p class="p2"><span class="Apple-converted-space">  </span>&lt;div id="errorMessage" class="error-message" hidden&gt;&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;/div&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;script src="app.js"&gt;&lt;/script&gt;</p>
-<p class="p1"><br></p>
-<p class="p2">&lt;/body&gt;</p>
-<p class="p2">&lt;/html&gt;</p>
+
+<div class="background-glow"></div>
+
+<div class="dashboard">
+
+  <!-- HEADER -->
+  <header class="topbar">
+
+    <div class="brand">
+      <div class="brand-logo">SF</div>
+
+      <div>
+        <h3>PERFORMANCE <span>INTELLIGENCE</span></h3>
+        <small>OPERATIONS CONTROL CENTER</small>
+      </div>
+    </div>
+
+    <div class="header-right">
+
+      <div class="live-status">
+        <span class="pulse"></span>
+        LIVE DATA
+      </div>
+
+      <span id="lastUpdated">Connecting...</span>
+
+      <button id="refreshBtn" title="Refresh data">↻</button>
+
+    </div>
+
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div>
+      <div class="eyebrow">NORTH REGION / FACILITY PERFORMANCE</div>
+
+      <h1>NCR Bilaspur <span>DC</span></h1>
+
+      <p>Daily operational performance and KPI intelligence.</p>
+    </div>
+
+    <div class="filter-box">
+
+      <label>REPORTING PERIOD</label>
+
+      <select id="monthFilter">
+        <option value="all">All Available Dates</option>
+      </select>
+
+    </div>
+
+  </section>
+
+
+  <!-- KPI CARDS -->
+  <section class="kpi-grid">
+
+    <article class="kpi-card blue">
+      <div class="kpi-label">AVERAGE DAILY SCORE</div>
+      <div class="kpi-value" id="averageScore">--</div>
+      <div class="kpi-description">Selected reporting period</div>
+    </article>
+
+    <article class="kpi-card purple">
+      <div class="kpi-label">LATEST QTD SCORE</div>
+      <div class="kpi-value" id="qtdScore">--</div>
+      <div class="kpi-description">Latest recorded QTD score</div>
+    </article>
+
+    <article class="kpi-card green">
+      <div class="kpi-label">BEST DAILY SCORE</div>
+      <div class="kpi-value" id="bestScore">--</div>
+      <div class="kpi-description" id="bestDate">Highest recorded score</div>
+    </article>
+
+    <article class="kpi-card orange">
+      <div class="kpi-label">WORKING DAYS</div>
+      <div class="kpi-value" id="workingDays">--</div>
+      <div class="kpi-description">Records available</div>
+    </article>
+
+  </section>
+
+
+  <!-- SCORE GRAPH -->
+  <section class="section-heading">
+    <div>
+      <div class="eyebrow">PERFORMANCE ANALYTICS</div>
+      <h2>Score Movement</h2>
+    </div>
+
+    <span>QTD vs Daily Score</span>
+  </section>
+
+
+  <section class="panel">
+
+    <div class="panel-header">
+      <div>
+        <h3>Daily Performance Trend</h3>
+        <p>Track your daily score against the QTD score.</p>
+      </div>
+
+      <span class="chart-tag">SCORE TREND</span>
+    </div>
+
+    <div class="chart-container score-chart">
+      <canvas id="scoreChart"></canvas>
+    </div>
+
+  </section>
+
+
+  <!-- OPERATIONAL KPI GRAPH -->
+  <section class="section-heading">
+    <div>
+      <div class="eyebrow">OPERATIONAL HEALTH</div>
+      <h2>KPI Trend Analysis</h2>
+    </div>
+
+    <span>Daily operational indicators</span>
+  </section>
+
+
+  <section class="panel">
+
+    <div class="panel-header">
+      <div>
+        <h3>Operational KPI Trends</h3>
+        <p>Select the indicators you want to compare.</p>
+      </div>
+
+      <span class="chart-tag">MULTI KPI</span>
+    </div>
+
+    <div class="metric-buttons">
+
+      <button class="active" data-metric="lpt">LPT U/S</button>
+
+      <button class="active" data-metric="received">Received to In-Transit</button>
+
+      <button class="active" data-metric="productivity">Productivity</button>
+
+      <button class="active" data-metric="misr">MISR</button>
+
+      <button class="active" data-metric="floor">Floor Miss</button>
+
+      <button class="active" data-metric="prime">Prime Misses</button>
+
+    </div>
+
+    <div class="chart-container operational-chart">
+      <canvas id="operationalChart"></canvas>
+    </div>
+
+  </section>
+
+
+  <!-- PERFORMANCE TABLE -->
+  <section class="section-heading">
+    <div>
+      <div class="eyebrow">DAILY RECORDS</div>
+      <h2>Performance History</h2>
+    </div>
+
+    <span id="recordCount">0 Records</span>
+  </section>
+
+
+  <section class="panel table-panel">
+
+    <div class="table-toolbar">
+
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search date, KPI or remarks..."
+      >
+
+      <button id="csvBtn">↓ Export CSV</button>
+
+    </div>
+
+    <div class="table-scroll">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>QTD Score</th>
+            <th>Daily Score</th>
+            <th>LPT U/S</th>
+            <th>Received to In-Transit</th>
+            <th>Productivity</th>
+            <th>MISR</th>
+            <th>Floor Miss</th>
+            <th>Prime Misses</th>
+            <th>Scan & Deliver</th>
+            <th>Remarks</th>
+          </tr>
+        </thead>
+
+        <tbody id="tableBody">
+
+          <tr>
+            <td colspan="11" class="empty">
+              Connecting to Google Sheets...
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <span>SHADOWFAX · NCR BILASPUR DC</span>
+
+    <span>AUTO REFRESH: 60 SECONDS</span>
+
+  </footer>
+
+  <div id="errorMessage" class="error-message" hidden></div>
+
+</div>
+
+<script src="app.js"></script>
+
 </body>
 </html>
